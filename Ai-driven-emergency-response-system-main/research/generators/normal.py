@@ -1,0 +1,3 @@
+from services.sensor_simulator import simulate_sensor_data
+def generate_normal():
+    return simulate_sensor_data("Normal")
